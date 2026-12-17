@@ -1,0 +1,10 @@
+{
+  "conversations": [
+    { "userId": "对方的userId" }
+  ],
+  "pollIntervalMs": 20000,
+  "labelAi": true,
+  "confirmSend": false,
+  "statePath": "data/state.json",
+  "dwsBin": "dws"
+}
